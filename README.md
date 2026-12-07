@@ -12,6 +12,7 @@ One directory per chapter, numbered like the chapters:
 - [07 · SMTP and ncat](07-smtp-and-ncat)
 - [08 · TCP and UDP programming](08-tcp-and-udp)
 - [09 · Network concurrency](09-network-concurrency)
+- [11 · HTTP and curl](11-http-and-curl)
 
 Clone this repository once, then `git pull` to get the examples of new
 chapters:
