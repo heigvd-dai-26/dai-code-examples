@@ -18,8 +18,8 @@ services:
       ## Traefik
       - traefik.enable=true
       ## Routers
-      # ATTENTION: each container must have different routers' names.
-      # In this case, the routers' names for this service is `whoami-with-host-based-routing`.
-      # Other services must have different routers' names.
+      # ATTENTION: each service must have its own router name.
+      # In this case, the router name for this service is `whoami-with-host-based-routing`.
+      # Other services must have different router names.
       - traefik.http.routers.whoami-with-host-based-routing.entrypoints=https
       - traefik.http.routers.whoami-with-host-based-routing.rule=Host(`${WHOAMI_FULLY_QUALIFIED_DOMAIN_NAME}`)
